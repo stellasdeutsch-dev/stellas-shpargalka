@@ -354,7 +354,7 @@ html:not(.anim) .shop .frdg{width:120px;margin-bottom:12px}html:not(.anim) .shop
 
 <header class="topbar"><div class="tb-in">
   <a class="brand" href="#top" aria-label="Наверх"><span class="tom" data-face="sparkle"></span>шпаргалка a1.</a>
-  <nav class="chips" id="chips" aria-label="Разделы"><a class="chip" href="#magnit">Магниты</a><a class="chip" href="#before">До и после</a><a class="chip" href="#bridge">Stellas</a><a class="chip" href="#price">Цены</a></nav>
+  <nav class="chips" id="chips" aria-label="Разделы"><a class="chip" href="#magnit">Магниты</a><a class="chip" href="#reklama">До и после</a><a class="chip" href="#bridge">Stellas</a><a class="chip" href="#price">Цены</a></nav>
 </div></header>
 <div class="rail" id="rail" aria-hidden="true"><div class="trk"></div><div class="fill" id="railFill"></div><div id="railTicks"></div><div class="thumb" id="railThumb"><span class="tom" data-face="happy"></span><span class="bub" id="railBub"></span></div></div>
 
@@ -387,7 +387,7 @@ html:not(.anim) .shop .frdg{width:120px;margin-bottom:12px}html:not(.anim) .shop
   </div>
 </div></section>
 
-<section class="sec stagew" id="before" data-face="sad" data-name="До и после"><div class="wrap stage" id="stage">
+<section class="sec stagew" id="reklama" data-face="sad" data-name="До и после"><div class="wrap stage" id="stage">
   <div class="caps">
     <div class="cap" id="cap1"><h2 class="mega">До: лист <span class="hl coral">висит дома</span></h2><p class="lede">Он знает про den. Но он на кухне, а ты у прилавка.</p></div>
     <div class="cap" id="cap2"><h2 class="mega">После: правило <span class="hl">в руке</span></h2><p class="lede">Подсмотрела в телефоне и сказала целиком.</p></div>
@@ -581,7 +581,7 @@ function ordiInit(){
   if(A){
     var w2 = splitWords($('#cap2 .mega'));
     G.set('#cap2', {autoAlpha:0}); G.set('.b3,.fly', {autoAlpha:0}); G.set('.b2', {scale:0, transformOrigin:'20% 100%'}); G.set('.mini', {y:function(){ return $('#shop').offsetHeight; }, rotation:24});
-    var tl = G.timeline({defaults:{ease:'power2.out'}, scrollTrigger:{trigger:'#before', start:'top 12%', end:'bottom bottom', scrub:.5, onUpdate:function(s){ setFace($('#buyer'), s.progress > .62 ? 'sparkle' : s.progress > .3 ? 'sad' : 'wow'); }}});
+    var tl = G.timeline({defaults:{ease:'power2.out'}, scrollTrigger:{trigger:'#reklama', start:'top 12%', end:'bottom bottom', scrub:.5, onUpdate:function(s){ setFace($('#buyer'), s.progress > .62 ? 'sparkle' : s.progress > .3 ? 'sad' : 'wow'); }}});
     tl.from('.b1', {scale:0, transformOrigin:'80% 100%', duration:.8, ease:'back.out(1.8)'}, 0)
       .from('.frdg', {y:-40, rotation:-8, duration:.8}, 0)
       .to('.b2', {scale:1, duration:.9, ease:'back.out(1.6)'}, 1)
@@ -603,7 +603,7 @@ function ordiInit(){
       .to('#buyer', {y:-26, duration:.3, repeat:3, yoyo:true, ease:'power1.out'}, 7.3)
       .to({}, {duration:.5}, 8.6);
     G.to('.seller', {y:-7, duration:1.2, repeat:-1, yoyo:true, ease:'sine.inOut'});
-    G.from('#cap1 .hl', {rotation:-16, scale:1.3, duration:1, ease:'elastic.out(1,.45)', scrollTrigger:{trigger:'#before', start:'top 60%', once:true}});
+    G.from('#cap1 .hl', {rotation:-16, scale:1.3, duration:1, ease:'elastic.out(1,.45)', scrollTrigger:{trigger:'#reklama', start:'top 60%', once:true}});
   }
 
   /* ---------- мост: доски, персонаж и экраны в планшете ---------- */
