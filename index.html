@@ -139,6 +139,7 @@ section.sec{padding:84px 0 40px;scroll-margin-top:56px;position:relative}
 .smile{width:30px;height:13px;border:4px solid #111;border-top:0;border-radius:0 0 30px 30px;margin-top:12px}
 .stk{position:absolute;z-index:4;font-weight:900;text-transform:uppercase;color:#fff;background:var(--indigo);padding:6px 12px;font-size:clamp(14px,3.8vw,22px);letter-spacing:.02em;rotate:-24deg;border-radius:4px}
 .stk.s1{left:3%;top:66%;animation:pop .7s 1.3s both cubic-bezier(.3,1.8,.5,1)}
+.stk.s2{right:4%;top:40%;background:var(--lav);color:#2A2560;rotate:-12deg;font-weight:600;text-transform:none;border-radius:6px;animation:pop .7s 1.5s both cubic-bezier(.3,1.8,.5,1)}
 @keyframes pop{from{transform:scale(0) rotate(30deg)}to{transform:none}}
 .hmeta{display:grid;gap:18px;margin-top:26px}
 .hmeta h1{font-size:clamp(30px,8vw,64px);font-weight:900;letter-spacing:-.035em;line-height:.98;margin:0}
@@ -287,6 +288,23 @@ html:not(.anim) .shop .frdg{width:120px;margin-bottom:12px}html:not(.anim) .shop
 .wave{display:block;width:120%;max-width:none;margin:8px -10% 0;height:auto}
 .ptx{min-height:3.2em;font-size:18px;line-height:1.4;font-weight:600;margin:14px 2px 0}
 @media (min-width:760px){.bridge{padding:104px 26px 0}.bridge .arch{height:100px}.bridge .walk{width:80px;top:29px}.plk{min-height:64px}.ptx{text-align:center;min-height:1.6em;font-size:21px}}
+/* гайды в холодильнике */
+.frig{position:relative;border-radius:34px;background:var(--mint);padding:12px;overflow:hidden;perspective:1100px;box-shadow:inset 0 0 0 2px #B9D0BD}
+.fin{position:relative;border-radius:24px;background:var(--mint2);padding:14px 10px 12px;display:grid;justify-items:center}
+.gph{position:relative;z-index:2;width:182px;aspect-ratio:390/844;border-radius:29px;background:var(--frame);padding:6px;box-shadow:0 18px 26px -18px rgba(40,20,30,.55)}
+.gsc{position:relative;height:100%;border-radius:23px;overflow:hidden;background:#fff}
+.gl{position:absolute;inset:0;visibility:hidden}.gl.on{visibility:visible}.gl .sec2{display:none}.anim .gl .sec2{display:block}.gl img,.gl video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shelf{width:calc(100% + 20px);height:9px;background:#A9C4AE;border-radius:4px;margin:-2px 0 0}
+.gcap{font-size:18px;font-weight:800;letter-spacing:-.015em;line-height:1.2;text-align:center;min-height:2.5em;display:grid;place-items:center;margin:6px 4px 8px}
+.gts{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;width:100%}
+.gt{position:relative;border-radius:13px;padding:3px;background:#fff;transition:scale .18s,background .2s,translate .2s;touch-action:manipulation}.gt:active{scale:.93}
+.gt img{width:100%;height:auto;aspect-ratio:10/14;object-fit:cover;object-position:50% 0;border-radius:10px}
+.gt[aria-pressed="true"]{background:var(--coral);translate:0 -5px}
+.door{display:none}
+.anim .door{display:grid;place-items:center;position:absolute;inset:0;z-index:5;border-radius:34px;background:var(--mint);box-shadow:inset 0 0 0 2px #B9D0BD;transform-origin:0 50%;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none}
+.door .hnd2{position:absolute;right:15px;top:34%;width:10px;height:150px;border-radius:9px;background:#8FA795}
+.door div{position:relative;width:54%;max-width:250px;rotate:-3deg}.door img{width:100%;height:auto;border-radius:6px;box-shadow:0 14px 24px -14px rgba(40,50,30,.6)}.door .tom{position:absolute;width:44px;left:50%;top:-22px;margin-left:-22px}
+@media (min-width:760px){.frig{padding:18px}.fin{grid-template-columns:auto 1fr;column-gap:44px;padding:26px 34px;align-items:center}.gph{width:250px;grid-row:1/4;border-radius:38px;padding:8px}.gsc{border-radius:30px}.shelf{width:100%;order:3}.gcap{font-size:clamp(26px,3.2vw,40px);text-align:left;width:100%;place-items:center start;margin:0}.gts{gap:12px}.gt{border-radius:18px;padding:5px}.gt img{border-radius:13px}}
 /* цифры */
 .fac{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0 0}
 .fac div{border-radius:20px;background:#fff;box-shadow:0 0 0 1px #EEEEE8;padding:13px 15px;font-size:15px;line-height:1.25;color:var(--ink2);transition:translate .25s}
@@ -317,7 +335,7 @@ html:not(.anim) .shop .frdg{width:120px;margin-bottom:12px}html:not(.anim) .shop
 @media (hover:hover){
  .btn:hover{background:#141414;color:#fff;translate:0 -2px}.btn.coral:hover{background:#FF8B7D;color:#141414}
  .chip:hover{background:#DADAD4;color:#141414}.chip.on:hover{background:#3B3B38;color:#fff}.brand .tom{transition:rotate .25s}.brand:hover .tom{rotate:-12deg}
- .say:hover{background:var(--coral3);scale:1.06}.bag .mgn:hover{background:var(--butter)}.again:hover{background:#fff}.hsheet:hover{scale:1.04}.plk:hover{translate:0 -4px}
+ .say:hover{background:var(--coral3);scale:1.06}.bag .mgn:hover{background:var(--butter)}.again:hover{background:#fff}.hsheet:hover{scale:1.04}.plk:hover{translate:0 -4px}.gt:hover{translate:0 -5px;background:var(--lime)}.gt[aria-pressed="true"]:hover{background:var(--coral)}
  .fac div:hover,.rvs figure:hover,.pr:hover{translate:0 -4px}.faq details:hover{background:#F6F8EA}.ft a:hover{background:#141414;color:#fff}
 }
 @media (prefers-reduced-motion:reduce){.btn,.plk,.pr,.fac div,.rvs figure{translate:none!important}}
@@ -398,6 +416,16 @@ html:not(.anim) .shop .frdg{width:120px;margin-bottom:12px}html:not(.anim) .shop
     <svg class="wave" viewBox="0 0 480 34" aria-hidden="true"><path id="wave" d="M0 16q15-11 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0" fill="none" stroke="#A9D6DA" stroke-width="4" stroke-linecap="round"/></svg></div>
   <p class="ptx" id="ptx" aria-live="polite">Грамматика по порядку, с алфавита.</p>
   <div class="fac" id="fac"><div><b data-n="340">340+</b>гайдов</div><div><b data-n="7500">7500+</b>слов с озвучкой</div><div><b data-n="269">269</b>разборов Goethe, telc, DTZ, ÖSD</div><div><b data-n="40">40</b>пробников</div></div>
+</div></section>
+
+<section class="sec" id="guides" data-face="wow" data-name="Гайды"><div class="wrap">
+  <h2 class="mega">Открывай <span class="hl">холодильник</span></h2>
+  <p class="lede" style="margin-bottom:12px">Лист висел снаружи. А это пять гайдов с полки.</p>
+  <div class="frig" id="frig"><div class="fin">
+    <div class="gph" id="gph"><div class="gsc" id="gsc"><div class="gl on"><video muted playsinline loop preload="none" poster="media/gaidy/satzbau-free_1.webp" src="media/gaidy/satzbau-free.mp4" width="540" height="1168" aria-label="Запись гайда. Порядок слов: глагол прибит ко второму месту"></video></div><div class="gl"><img src="media/gaidy/trennbare-clean_1.webp" alt="Гайд. Глаголы, которые рвутся пополам" width="390" height="844" loading="lazy"><img class="sec2" src="media/gaidy/trennbare-clean_2.webp" alt="" width="390" height="844" loading="lazy"></div><div class="gl"><video muted playsinline loop preload="none" poster="media/gaidy/perfekt_1.webp" src="media/gaidy/perfekt.mp4" width="540" height="1168" aria-label="Запись гайда. Перфект: как говорить о вчерашнем дне"></video></div><div class="gl"><video muted playsinline loop preload="none" poster="media/gaidy/plural_1.webp" src="media/gaidy/plural.mp4" width="540" height="1168" aria-label="Запись гайда. Множественное число и его пять окончаний"></video></div><div class="gl"><img src="media/gaidy/ordinalzahlen_1.webp" alt="Гайд. Порядковые числа: первый, третий, двадцатый" width="390" height="844" loading="lazy"><img class="sec2" src="media/gaidy/ordinalzahlen_2.webp" alt="" width="390" height="844" loading="lazy"></div></div></div>
+    <div class="gcap" id="gcap" aria-live="polite">Порядок слов: глагол прибит ко второму месту</div>
+    <div class="gts" id="gts"><button class="gt" type="button" aria-pressed="true" aria-label="Порядок слов: глагол прибит ко второму месту"><img src="media/gaidy/satzbau-free_1.webp" alt="" width="390" height="844" loading="lazy"></button><button class="gt" type="button" aria-pressed="false" aria-label="Глаголы, которые рвутся пополам"><img src="media/gaidy/trennbare-clean_1.webp" alt="" width="390" height="844" loading="lazy"></button><button class="gt" type="button" aria-pressed="false" aria-label="Перфект: как говорить о вчерашнем дне"><img src="media/gaidy/perfekt_1.webp" alt="" width="390" height="844" loading="lazy"></button><button class="gt" type="button" aria-pressed="false" aria-label="Множественное число и его пять окончаний"><img src="media/gaidy/plural_1.webp" alt="" width="390" height="844" loading="lazy"></button><button class="gt" type="button" aria-pressed="false" aria-label="Порядковые числа: первый, третий, двадцатый"><img src="media/gaidy/ordinalzahlen_1.webp" alt="" width="390" height="844" loading="lazy"></button></div><span class="shelf" aria-hidden="true"></span>
+  </div><div class="door" id="door" aria-hidden="true"><span class="hnd2"></span><div><span class="tom" data-face="wink"></span><img src="media/list-a1.webp" alt="" width="800" height="1131"></div></div></div>
 </div></section>
 
 <section class="sec" id="reviews" data-face="blush" data-name="Отзывы"><div class="wrap">
@@ -605,6 +633,34 @@ function ordiInit(){
     G.to('#wave', {x:-60, duration:2.4, repeat:-1, ease:'none'});
   }
 
+  /* ---------- гайды: дверца открывается, телефон листает полку ---------- */
+  var gls = $$('#gsc .gl'), gts = $$('#gts .gt'), gi = 0, gAuto = true, gSeen = false, gT = 0;
+  function gPlay(){
+    gls.forEach(function(l, i){ var v = $('video', l); if(!v) return; v.muted = true; if(i === gi && gSeen && !reduce && !D.hidden){ var p = v.play(); if(p && p.catch) p.catch(function(){}); } else if(!v.paused) v.pause(); });
+  }
+  function guide(i){
+    if(i === gi) return; var old = gls[gi], nw = gls[i]; gi = i; gT = 0;
+    gts.forEach(function(b, k){ b.setAttribute('aria-pressed', k === i); });
+    $('#gcap').textContent = gts[i].getAttribute('aria-label');
+    gls.forEach(function(l){ if(G) G.killTweensOf(l); l.classList.toggle('on', l === nw || (A && l === old)); l.style.zIndex = l === nw ? 2 : 1; if(G) G.set(l, {yPercent:0}); });
+    if(A){
+      G.fromTo(nw, {yPercent:102}, {yPercent:0, duration:.6, ease:'power3.out', onComplete:function(){ if(gls[gi] === nw) old.classList.remove('on'); }});
+      G.fromTo('#gph', {y:0, rotation:0}, {keyframes:[{y:-12, rotation:i % 2 ? 2.5 : -2.5, duration:.2, ease:'power2.out'},{y:0, rotation:0, duration:.6, ease:'bounce.out'}]});
+      G.fromTo('#gcap', {x:-20}, {x:0, duration:.5, ease:'back.out(1.8)'});
+      var s2 = $('.sec2', nw); if(s2) G.fromTo(s2, {yPercent:100}, {yPercent:0, duration:.9, delay:2.2, ease:'power2.inOut', overwrite:true});
+    }
+    gPlay();
+  }
+  gts.forEach(function(b, i){ b.onclick = function(){ gAuto = false; guide(i); }; });
+  whenVisible($('#gph'), function(){ gSeen = true; gPlay(); }, function(){ gSeen = false; gPlay(); }, .5);
+  D.addEventListener('visibilitychange', gPlay);
+  if(A){
+    $('#gcap').removeAttribute('aria-live');
+    setInterval(function(){ if(gAuto && gSeen && !D.hidden && ++gT >= 5) guide((gi + 1) % 5); }, 1000);
+    G.fromTo('#door', {rotationY:0}, {rotationY:-104, ease:'power1.in', scrollTrigger:{trigger:'#frig', start:'top 72%', end:'top 34%', scrub:.5}});
+    G.from(gts, {y:60, rotation:function(i){ return i % 2 ? 12 : -12; }, duration:.8, ease:'back.out(1.8)', stagger:.08, scrollTrigger:{trigger:'#frig', start:'top 45%', once:true}});
+  }
+
   /* ---------- цифры, отзывы, ценники, финал ---------- */
   if(A){
     $$('#fac b').forEach(function(b){ var n = +b.dataset.n, end = b.textContent, o = {v:0}; G.to(o, {v:n, duration:1.5, ease:'power3.out', onUpdate:function(){ b.textContent = Math.round(o.v); }, onComplete:function(){ b.textContent = end; }, scrollTrigger:{trigger:'#fac', start:'top 90%', once:true}}); });
@@ -628,7 +684,7 @@ function ordiInit(){
   function layoutTicks(){ var h = rail.clientHeight, dh = docH(); secs.forEach(function(s, i){ ticks[i].style.top = Math.min(h, (s.offsetTop - 60) / dh * h) + 'px'; }); }
   function setCur(i){
     if(i === cur) return; cur = i;
-    var id = i >= 0 ? secs[i].id : ''; if(id === 'reviews') id = 'bridge';
+    var id = i >= 0 ? secs[i].id : ''; if(id === 'reviews' || id === 'guides') id = 'bridge';
     chips.forEach(function(c){ c.classList.toggle('on', c.hash === '#' + id); });
     ticks.forEach(function(t, k){ t.classList.toggle('on', k === i); });
     if(i >= 0){
